@@ -1,0 +1,112 @@
+/* ==========================================================================
+   DESIGN TOKENS — Rohan Bhandari Portfolio
+   --------------------------------------------------------------------------
+   Extracted from references/:
+   • reference-1.jpg  → near-black canvas, electric-blue accent, split hero
+                        with a blue-glow portrait card, hairline service strip.
+   • refernce-2.mp4   → charcoal canvas, ultra-bold extended display type,
+                        italic serif modifier words, tilted colour pills
+                        (green / red / violet), ghost "Work" headings,
+                        rounded media cards with pill labels, smooth expo
+                        easing and calm ~0.8s reveal pacing.
+   ========================================================================== */
+
+:root {
+  /* ---------- Colour: 60 / 30 / 10 ---------- */
+  /* 60 — canvas */
+  --bg-primary: #0b0c10;
+  --bg-secondary: #101116;
+
+  /* 30 — surfaces */
+  --surface-card: #14151b;
+  --surface-elevated: #1a1b22;
+  --surface-glass: rgba(20, 21, 27, 0.62);
+  --surface-glass-strong: rgba(16, 17, 22, 0.82);
+
+  /* 10 — accent (electric blue from reference-1) */
+  --accent-primary: #3d7bff;
+  --accent-hover: #5b8fff;
+  --accent-soft: rgba(61, 123, 255, 0.14);
+  --accent-glow: rgba(61, 123, 255, 0.45);
+
+  /* Secondary pill palette (from refernce-2) — decorative use only */
+  --tag-green: #2fe39a;
+  --tag-red: #ff4d61;
+  --tag-violet: #6d4dff;
+
+  /* Text — all meet WCAG AA on --bg-primary */
+  --text-primary: #f3f4f6;   /* 17.6 : 1 */
+  --text-secondary: #c9cbd3; /* 11.9 : 1 */
+  --text-muted: #9a9ca8;     /*  7.0 : 1 */
+  --text-on-accent: #ffffff;
+
+  /* Borders */
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.18);
+  --border-accent: rgba(61, 123, 255, 0.5);
+
+  /* State */
+  --success: #2fe39a;
+  --danger: #ff6b7a;
+
+  /* ---------- Typography ---------- */
+  --font-display: 'Archivo', 'Hanken Grotesk', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', monospace;
+
+  --display-stretch: 115%;
+
+  --text-hero: clamp(3rem, 9.5vw, 8rem);
+  --text-h1: clamp(2.5rem, 6vw, 5rem);
+  --text-h2: clamp(2rem, 4.2vw, 3.5rem);
+  --text-h3: clamp(1.25rem, 2vw, 1.625rem);
+  --text-lead: clamp(1.125rem, 1.6vw, 1.375rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* ---------- Spacing (8pt grid) ---------- */
+  --space-1: 0.25rem;  /*  4px */
+  --space-2: 0.5rem;   /*  8px */
+  --space-3: 1rem;     /* 16px */
+  --space-4: 1.5rem;   /* 24px */
+  --space-5: 2rem;     /* 32px */
+  --space-6: 3rem;     /* 48px */
+  --space-7: 4rem;     /* 64px */
+  --space-8: 6rem;     /* 96px */
+  --space-9: 8rem;     /* 128px */
+
+  --section-pad: clamp(4rem, 8vw, 8rem);
+  --card-pad: clamp(1.25rem, 2.5vw, 2rem);
+  --container: 1280px;
+  --gutter: clamp(1rem, 4vw, 2rem);
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* ---------- Elevation ---------- */
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 20px 40px -24px rgba(0, 0, 0, 0.6);
+  --shadow-float: 0 24px 60px -20px rgba(0, 0, 0, 0.7);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  /* ---------- Motion ---------- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 0.2s;
+  --dur-base: 0.4s;
+  --dur-slow: 0.8s;
+
+  /* ---------- Layers ---------- */
+  --z-bg: -1;
+  --z-base: 1;
+  --z-nav: 50;
+  --z-chat: 80;
+  --z-modal: 90;
+  --z-toast: 95;
+  --z-cursor: 100;
+}
